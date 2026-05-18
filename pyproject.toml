@@ -1,0 +1,26 @@
+[project]
+name = "harness-engineering"
+version = "0.1.0"
+description = "Harness Engineering 学习项目 — 从 Context Engineering 到 Agent 系统构建"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27",
+    "openai>=1.0",
+    "rich>=13.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+mem0 = ["mem0ai>=0.1"]
+full = [
+    "mem0ai>=0.1",
+    "chromadb>=0.5",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["src/harness*"]
