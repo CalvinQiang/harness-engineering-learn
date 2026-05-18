@@ -83,9 +83,10 @@ tests/          ← 测试
 
 ## Git 约束
 
-- 每次有意义的改动都要 `git commit`
+- 每次有意义的改动都要 `git commit`，然后 `git push` 到远端
 - commit message 用英文，格式：`type: 简短描述`
 - 类型：feat, docs, fix, refactor, chore
+- 远端地址：`git@github.com:CalvinQiang/harness-engineering-learn.git`
 
 ---
 
