@@ -1,6 +1,6 @@
 # Harness Engineering 学习项目
 
-配套《Harness工程：从上下文管理到Agent系统构建》的实践代码库。
+配套《Harness 实战：从零构建 AI Agent》的实践代码库。
 
 ## 学习路线
 

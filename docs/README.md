@@ -1,10 +1,10 @@
-# 《Harness工程实践》— 目录
+# 《Harness 实战：从零构建 AI Agent》— 目录
 
-> 从 Context Engineering 到 Agent 系统构建
+> Harness 实战：从零构建 AI Agent
 
 ## 前言
 
-本文档是《Harness工程实践》的学习手册，配套代码仓库使用。
+本文档是《Harness 实战：从零构建 AI Agent》的学习手册，配套代码仓库使用。
 涵盖从基础的 LLM API 调用到完整的 Agent 系统构建。
 
 ---
